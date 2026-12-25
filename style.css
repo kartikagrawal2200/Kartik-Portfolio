@@ -31,7 +31,16 @@ section{max-width:1100px;margin:auto;padding:80px 20px;scroll-margin-top:40px}
 .view.drag{cursor:grabbing;scroll-snap-type:none}
 .slide{flex:0 0 min(640px,86vw);scroll-snap-align:center}
 .shot{height:280px;border-radius:12px;box-shadow:var(--in);display:grid;place-items:center;position:relative;overflow:hidden;font:800 2.2rem 'Bricolage Grotesque',sans-serif;margin-bottom:18px;text-align:center}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--bg)}
+.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0f172a;display:none}
+.shot.playing img,.shot.playing .shot-play{display:none}
+.shot.playing video{display:block}
+.shot-play{position:relative;z-index:2;width:62px;height:62px;border-radius:50%;border:0;background:rgba(27,37,64,.82);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.28);transition:transform .2s,background-color .2s}
+.shot-play:hover{transform:scale(1.08);background:var(--ac)}
+.shot-play::before{content:"";margin-left:4px;border-style:solid;border-width:11px 0 11px 20px;border-color:transparent transparent transparent #fff}
+.shot-close{position:absolute;top:10px;right:10px;z-index:3;width:32px;height:32px;border-radius:50%;border:0;background:rgba(27,37,64,.86);color:#fff;font:700 18px/1 system-ui,sans-serif;cursor:pointer;display:none;place-items:center}
+.shot.playing .shot-close{display:grid}
+.shot-close:hover{background:var(--ac)}
 form{display:grid;gap:18px}input,textarea{font:inherit;border:0;border-radius:12px;padding:14px 18px;background:var(--bg);box-shadow:var(--in);color:var(--ink)}
 .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.line::before{left:8px}.step,.step:nth-child(even){width:auto;margin-left:36px}.step::after,.step:nth-child(even)::after{left:-37px;right:auto}.shot{height:190px}}
