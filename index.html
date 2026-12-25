@@ -1,113 +1,509 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kartik Agrawal | Portfolio</title>
-<link rel="icon" href="data:,">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#github">GitHub</a><a href="#projects">Projects</a><a href="experience.html">Experience</a><a href="#contact">Contact</a></nav>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kartik Agrawal | AI Builder's Workbench</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidenav" aria-label="Main navigation">
+    <a class="brand" href="#home">
+      <span class="brand-mark" aria-hidden="true">K</span>
+      <span>Workbench</span>
+    </a>
+    <div class="nav-links">
+      <a href="#home" class="on">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+        <span class="nav-label">Projects</span>
+      </a>
+      <a href="#about">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 14.5-4 16 0"/></svg>
+        <span class="nav-label">About</span>
+      </a>
+      <a href="#skills">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+        <span class="nav-label">Skills</span>
+      </a>
+      <a href="#journey" class="hide-mobile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        <span class="nav-label">Journey</span>
+      </a>
+      <a href="experience.html" class="hide-mobile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        <span class="nav-label">Experience</span>
+      </a>
+      <a href="#contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span class="nav-label">Contact</span>
+      </a>
+    </div>
+  </nav>
 
-<section class="hero" id="home"><div class="hero-text"><h1>Hi, I’m <span class="grad">Kartik Agrawal</span></h1><h2 class="role">Front-End Developer &amp; AI Systems Builder<span class="cur"></span></h2><p class="lead">Fast web products and practical AI tools, built end to end.<br>Currently shipping Samajh, Hubverse and SpendLeaf.</p><a class="btn" href="#projects">Explore my projects</a><a class="btn alt" href="#contact">Start a conversation</a></div>
-<div class="orbit"><img src="assets/photo.jpg" alt="Kartik Agrawal"><span style="--a:0deg">Python</span><span style="--a:45deg">JavaScript</span><span style="--a:90deg">HTML</span><span style="--a:135deg">CSS</span><span style="--a:180deg">Supabase</span><span style="--a:225deg">Figma</span><span style="--a:270deg">GitHub</span><span style="--a:315deg">OOPs</span></div>
-<span class="float f1">AI systems</span><span class="float f2">Hackathons</span><span class="float f3">Web apps</span></section>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-intro">
+        <span class="hero-badge"><span class="hero-dot" aria-hidden="true"></span>AI Builder's Workbench</span>
+        <h1>Kartik Agrawal</h1>
+        <p class="hero-role">Front-End Developer &amp; AI Systems Builder</p>
+        <p class="hero-lead">Fast web products and practical AI tools, built end to end. Explore Samajh, Hubverse, SpendLeaf and Paper &times; Earth.</p>
+        <div class="btn-row">
+          <a class="btn" href="#projects">Explore projects</a>
+          <button class="btn secondary" type="button" id="heroLiveBtn">Live demo</button>
+        </div>
+      </div>
 
-<section id="about"><h2>About me</h2><div class="card long">
-<p>Hi, I’m <b>Kartik Agrawal</b>, from Sheopur, Madhya Pradesh, India. I’m a first-year B.Tech Computer Science and Engineering student specialising in AI and Machine Learning at <b>Lovely Professional University</b> in Punjab. I joined in 2026 and will graduate in 2030. I learn best by building things people can open and use.</p>
-<p>I completed my Class 12 at Maharaja Agrasen Higher Secondary School, Sheopur. At LPU I am studying CSE with an AI/ML focus, alongside DSA and object-oriented programming.</p>
-<p>I have built Samajh, Hubverse and SpendLeaf, an environment education website for my coursework and a 3D game in Three.js. I am now working on more web apps and AI tools.</p>
-<p><b>Where I began and where I am now.</b> I started with the basics of web development, HTML, CSS and JavaScript, then learned Python. From there I moved into backend and coding projects, building APIs with FastAPI and Node.js, setting up databases and sign-in with Supabase, and deploying my apps on Vercel. Then I started joining hackathons, where I learned to build quickly as a team. Today I am bringing all of this together in AI tools and full-stack products.</p>
-</div></section>
+      <div class="workbench-wrap">
+        <div class="app-window">
+          <div class="app-bar">
+            <div class="win-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="win-title" id="winTitle">Samajh</span>
+            <span class="win-status" id="winStatus">Live</span>
+          </div>
+          <button class="app-screen" type="button" id="winScreen" aria-label="Scroll to selected project details">
+            <img src="assets/poster-samajh.jpg" alt="Samajh preview screenshot" class="is-active" data-idx="0">
+            <img src="assets/poster-hubverse.jpg" alt="Hubverse preview screenshot" data-idx="1">
+            <img src="assets/poster-spendleaf.jpg" alt="SpendLeaf preview screenshot" data-idx="2">
+            <img src="assets/poster-paper-x-earth.jpg" alt="Paper x Earth preview screenshot" data-idx="3">
+          </button>
+          <div class="screen-caption">
+            <div class="screen-caption-text">
+              <strong id="capName">Samajh</strong>
+              <span id="capDesc">Upload a photo or PDF of a confusing document and get it explained simply.</span>
+            </div>
+            <button class="btn screen-cta" type="button" id="capBtn">View project</button>
+          </div>
+        </div>
 
-<section id="goal"><h2>My goal</h2><div class="card long">
-<p>I want to build technology innovations that go beyond experimentation and deliver measurable development. My aim is to become an <b>AI/ML and full-stack software engineer</b> who builds products people rely on, not only demos.</p>
-<p>One of the things I want to build is a <b>platform for museums</b>, where visitors and staff can explore collections, learn through interactive content and stay connected with what is on display. I want it to be simple to use, reliable and built on sound engineering.</p>
-<p>Along the way I want to grow my problem-solving on LeetCode with a steady, focused practice routine, strengthen my DSA skills, compete in more hackathons and keep shipping projects that solve real problems and create value for the people who use them.</p>
-</div></section>
+        <div class="project-tabs" role="tablist" aria-label="Preview projects">
+          <button class="project-tab is-active" type="button" role="tab" aria-selected="true" data-idx="0">Samajh</button>
+          <button class="project-tab" type="button" role="tab" aria-selected="false" data-idx="1">Hubverse</button>
+          <button class="project-tab" type="button" role="tab" aria-selected="false" data-idx="2">SpendLeaf</button>
+          <button class="project-tab" type="button" role="tab" aria-selected="false" data-idx="3">Paper &times; Earth</button>
+        </div>
+      </div>
+    </section>
 
-<section id="skills"><h2>Coding skills</h2><div class="cgrid" id="cgrid"></div><p class="cnote" id="cnote"></p>
-</section>
+    <!-- Projects -->
+    <section id="projects">
+      <div class="section-head">
+        <span class="eyebrow">Selected work</span>
+        <h2>Projects</h2>
+        <p class="section-sub">Demo recordings load as you scroll near each project, play muted when visible, and include controls.</p>
+      </div>
+      <div class="project-list" id="projectList"></div>
+    </section>
 
-<section id="github"><h2>GitHub &amp; more</h2><div class="side"><div class="main"><div class="tiles" id="tiles"></div><div class="panel" id="gh"></div></div>
-<div class="aside"><div class="card side3d" id="leetcode"><h3>LeetCode</h3><div class="bigstat"><b>57</b><span>questions solved</span></div></div>
-<div class="card side3d" id="linkedin"><a class="corner" href="https://www.linkedin.com/in/kartikagrawal2200" target="_blank" rel="noopener">Open ↗</a><h3>LinkedIn</h3><div class="bigstat"><b id="t-li2"></b><span>followers</span></div><p class="note">Kartik Agrawal · @kartikagrawal2200</p></div></div></div></section>
+    <!-- About & Goal -->
+    <section id="about">
+      <div class="section-head">
+        <span class="eyebrow">Background</span>
+        <h2>About &amp; Goal</h2>
+      </div>
+      <div class="two-col">
+        <article class="card about-card">
+          <h3>About me</h3>
+          <p>I’m <strong>Kartik Agrawal</strong> from Sheopur, Madhya Pradesh, India. I’m a first-year B.Tech Computer Science and Engineering student specialising in AI and Machine Learning at <strong>Lovely Professional University</strong> (2026–2030).</p>
+          <p>I learn best by building things people can open and use—starting from HTML, CSS, JavaScript and Python, then moving into FastAPI, Node.js, Supabase, hackathons and AI tools.</p>
+        </article>
+        <article class="card about-card">
+          <h3>My goal</h3>
+          <p>My aim is to become an <strong>AI/ML and full-stack software engineer</strong> who builds reliable products people actually use, not just demos.</p>
+          <p>I want to build a platform for museums to explore collections through interactive content, while steadily improving my DSA, LeetCode practice and hackathon teamwork.</p>
+        </article>
+      </div>
+    </section>
 
-<section id="projects" style="max-width:none"><h2>Projects</h2><div class="view" id="view" tabindex="0" aria-label="Projects. Drag or use arrow keys."></div></section>
+    <!-- Skills + GitHub / LeetCode -->
+    <section id="skills">
+      <div class="section-head">
+        <span class="eyebrow">Toolkit &amp; activity</span>
+        <h2>Skills, GitHub &amp; LeetCode</h2>
+        <p class="section-sub">Grouped by what I use each tool for, alongside my coding activity.</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
 
-<section id="contact"><h2>Let’s talk</h2><div class="card contact-card"><p class="lead-c">Tell me your name, your email and what you would like to discuss. Your message comes straight to my inbox.</p>
-<form id="contactForm" name="contact"><input type="checkbox" name="botcheck" hidden style="display:none">
-<input name="name" placeholder="Your name" required aria-label="Your name">
-<input type="email" name="email" placeholder="Your email" required aria-label="Your email">
-<select name="option" required aria-label="Reason for contacting"><option value="" disabled selected>Choose an option</option><option>Project collaboration</option><option>Hackathon team</option><option>Internship or job</option><option>Feedback on my work</option><option>Something else</option></select>
-<textarea name="message" rows="5" placeholder="Your message" required aria-label="Your message"></textarea>
-<button class="btn" type="submit">Send message</button><p class="status" id="formStatus" role="status"></p></form></div></section>
+      <div class="stats-row">
+        <div class="card">
+          <div class="gh-head">
+            <h3>GitHub activity</h3>
+            <a id="ghLink" href="https://github.com/kartikagrawal2200" target="_blank" rel="noopener">@kartikagrawal2200 &nearr;</a>
+          </div>
+          <div class="gh-tiles" id="ghTiles"></div>
+          <div class="gh-meta" id="ghMeta"></div>
+          <div class="gh-chart-wrap" id="ghChartWrap"></div>
+        </div>
 
-<script src="data.js"></script>
-<script>
-const $=s=>document.querySelector(s), D=DATA, G=D.githubStats, L=D.leetcode, GM=D.githubManual;
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const link=(u,t)=>u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
-const box=(t,x)=>`<div class="card"><h3>${esc(t)}</h3><p>${esc(x)}</p></div>`;
-const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
-const setTxt=(id,v)=>{const el=document.getElementById(id);if(el&&v!=null)el.textContent=v};
+        <div class="side-stats">
+          <div class="card big-stat-card">
+            <div class="stat-card-head">
+              <h3>LeetCode</h3>
+            </div>
+            <div class="big-num" id="lcSolved">57</div>
+            <p>questions solved so far</p>
+          </div>
 
-// Hero
+          <div class="card big-stat-card">
+            <div class="stat-card-head">
+              <h3>LinkedIn</h3>
+              <a id="liLink" href="https://www.linkedin.com/in/kartikagrawal2200" target="_blank" rel="noopener">Open &nearr;</a>
+            </div>
+            <div class="big-num" id="liFollowers">407</div>
+            <p>followers &middot; @kartikagrawal2200</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-// Coding skills (four boxes plus design tools)
-const cbox=(t,items)=>`<div class="card cbox"><h3>${esc(t)}</h3><div class="citems">${items.map(n=>`<div class="citem"><b>${esc(n)}</b></div>`).join('')}</div></div>`;
-$('#cgrid').innerHTML=D.skills.groups.map(g=>cbox(g.title,g.items)).join('');
-document.querySelectorAll('.cbox').forEach(b=>b.addEventListener('click',e=>{if(e.target.closest('.citem'))return;b.classList.toggle('open')}));
-document.querySelectorAll('.citem').forEach(c=>c.addEventListener('click',()=>{c.classList.toggle('active');const n=c.querySelector('b').textContent;const note=document.getElementById('cnote');if(note)note.textContent=c.classList.contains('active')?n+' selected':''}));
-setTxt('t-li2',D.linkedinFollowers);
+    <!-- Horizontal Journey -->
+    <section id="journey">
+      <div class="section-head">
+        <span class="eyebrow">Progression</span>
+        <h2>Journey</h2>
+        <p class="section-sub">From core web fundamentals to shipping full-stack apps and AI tools.</p>
+      </div>
+      <div class="timeline-scroll">
+        <div class="timeline-track">
+          <div class="t-step">
+            <div class="t-step-stage">Stage 01</div>
+            <h3>HTML / CSS / JS</h3>
+            <p>Started with web development fundamentals and building interactive pages.</p>
+          </div>
+          <div class="t-step">
+            <div class="t-step-stage">Stage 02</div>
+            <h3>Python</h3>
+            <p>Completed basic Python in 30 days with tutorials and freeCodeCamp practice.</p>
+          </div>
+          <div class="t-step">
+            <div class="t-step-stage">Stage 03</div>
+            <h3>Backend</h3>
+            <p>Built APIs with FastAPI and Node.js, auth and databases with Supabase, and hosted apps on Vercel and Render.</p>
+          </div>
+          <div class="t-step">
+            <div class="t-step-stage">Stage 04</div>
+            <h3>Hackathons</h3>
+            <p>Competed in Smart India Hackathon, DevStorm, CommitCon and HACK-DAY.</p>
+          </div>
+          <div class="t-step">
+            <div class="t-step-stage">Stage 05</div>
+            <h3>AI products</h3>
+            <p>Bringing everything together in Samajh, Hubverse, SpendLeaf and Paper &times; Earth.</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <a class="btn secondary" href="experience.html">View full experience timeline</a>
+      </div>
+    </section>
 
-// GitHub tiles (manual values first, live GitHub values replace them)
-const tile=(id,label,val)=>`<div class="card num tile float-card"><b id="${id}">${val}</b><span>${label}</span></div>`;
-$('#tiles').innerHTML=tile('t-repos','Repositories',GM.repos)+tile('t-stars','Stars',GM.stars)+tile('t-contrib','Contributions',GM.contributions)+tile('t-followers','Followers',GM.followers);
-get(`https://api.github.com/users/${D.github}`).then(u=>{setTxt('t-repos',u.public_repos);setTxt('t-followers',u.followers)}).catch(()=>{});
-get(`https://api.github.com/users/${D.github}/repos?per_page=100`).then(rs=>{const own=rs.filter(r=>!r.fork);setTxt('t-stars',own.reduce((a,r)=>a+r.stargazers_count,0))}).catch(()=>{});
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-head">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Let’s talk</h2>
+        <p class="section-sub">Tell me your name, your email and what you would like to discuss. Your message comes straight to my inbox.</p>
+      </div>
+      <div class="card contact-card">
+        <form class="contact-form" id="contactForm" name="contact">
+          <input type="checkbox" name="botcheck" hidden style="display:none">
+          <div class="field-row">
+            <div class="field">
+              <label for="cName">Your name</label>
+              <input id="cName" name="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="cEmail">Your email</label>
+              <input id="cEmail" type="email" name="email" placeholder="Your email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cOption">Topic</label>
+            <select id="cOption" name="option" required>
+              <option value="" disabled selected>Choose an option</option>
+              <option>Project collaboration</option>
+              <option>Hackathon team</option>
+              <option>Internship or job</option>
+              <option>Feedback on my work</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMessage">Your message</label>
+            <textarea id="cMessage" name="message" rows="5" placeholder="Your message" required></textarea>
+          </div>
+          <div class="btn-row" style="margin-top:4px">
+            <button class="btn" type="submit">Send message</button>
+          </div>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
 
-// GitHub panel
-$('#gh').innerHTML=`<div class="ptitle"><span>GitHub activity</span><a class="mini" href="https://github.com/${esc(D.github)}" target="_blank" rel="noopener">@${esc(D.github)} ↗</a></div>
-<div class="streak"><div><b>${G.total}</b><span>Contributions since ${esc(G.since)}</span></div><div><b>${G.current}</b><span>Current streak</span></div><div><b>${G.longest}</b><span>Longest streak<br>${esc(G.longestRange)}</span></div></div>
-<div class="kv"><span>Active days <b>${G.activeDays}</b></span><span>Avg per day <b>${G.avgPerDay}</b></span><span>Best day <b>${esc(G.bestDay)}</b></span></div>
-<div class="graph"><img src="https://ghchart.rshah.org/0f8f83/${esc(D.github)}" alt="GitHub contribution graph"></div>
-<h4>Recently worked on</h4><div class="repo3">${G.recent.map(r=>`<a class="repo" href="https://github.com/${esc(D.github)}" target="_blank" rel="noopener">${esc(r)}</a>`).join('')}</div>`;
+    <footer>
+      <span>&copy; 2026 Kartik Agrawal</span>
+      <span>Sheopur, Madhya Pradesh, India</span>
+    </footer>
+  </main>
 
-// Projects
-$('#view').innerHTML=D.projects.map(p=>`<article class="slide card"><div class="shot">${esc(p.name)}<img src="${p.photo}" alt="${esc(p.name)} screenshot" draggable="false" onerror="this.remove()"></div><span class="status">${esc(p.status)}</span><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p><h4>What I built</h4><p>${esc(p.built)}</p><div class="feat">${p.features.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p><b>Built with:</b> ${esc(p.tech)}</p>${link(p.live,'Live demo')}${p.code?link(p.code,'Source code'):'<p class="note">Source code is private.</p>'}</article>`).join('');
+  <script src="data.js"></script>
+  <script>
+    const D = DATA, G = D.githubStats, GM = D.githubManual, L = D.leetcode;
+    const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const setTxt = (id, v) => { const el = document.getElementById(id); if (el && v != null) el.textContent = v; };
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    const projectConfig = [
+      {
+        num: '01',
+        id: 'proj-samajh',
+        name: 'Samajh',
+        status: 'Live',
+        poster: 'assets/poster-samajh.jpg',
+        video: 'assets/samajh-demo.mp4',
+        short: 'Upload a photo or PDF of a confusing document and get it explained simply.',
+        problem: 'Important documents can be hard to understand because of dense, confusing language.',
+        built: 'A tool that reads a photo or PDF of a document and explains it in simple everyday language.',
+        features: ['Photo and PDF upload', 'Hinglish and Hindi output', 'FastAPI backend', 'Gemini for explanations'],
+        tech: 'FastAPI, Gemini',
+        live: 'https://samajh-frontend-nqre.vercel.app/',
+        code: ''
+      },
+      {
+        num: '02',
+        id: 'proj-hubverse',
+        name: 'Hubverse',
+        status: 'Live, in progress',
+        poster: 'assets/poster-hubverse.jpg',
+        video: 'assets/hubverse-demo.mp4',
+        short: 'Web app store for Android and web apps with publisher and admin workflows.',
+        problem: 'Sharing my Android and web apps in one organized place with proper sign-up and review.',
+        built: 'A web app store where people discover and download my apps, with sign-up before download, a publisher workspace and admin approval.',
+        features: ['Sign-up before download', 'Publisher workspace', 'Admin approval', 'Supabase auth and data', 'Deployed on Vercel'],
+        tech: 'Next.js, Supabase, Vercel, Render',
+        live: 'https://hubverse-market.vercel.app/',
+        code: ''
+      },
+      {
+        num: '03',
+        id: 'proj-spendleaf',
+        name: 'SpendLeaf',
+        status: 'Built',
+        poster: 'assets/poster-spendleaf.jpg',
+        video: 'assets/spendleaf-demo.mp4',
+        short: 'Expense tracking app with bill photos and an AI chatbot.',
+        problem: 'Keeping track of everyday expenses and receipts in one simple place.',
+        built: 'An Android app to log expenses, attach bill photos and ask an AI chatbot about my spending.',
+        features: ['Expense tracking', 'Bill photo capture', 'AI chatbot', 'Render backend'],
+        tech: 'Android, Render',
+        live: '',
+        code: 'https://github.com/kartikagrawal2200/spendleaf'
+      },
+      {
+        num: '04',
+        id: 'proj-paper-x-earth',
+        name: 'Paper × Earth',
+        status: 'Live',
+        poster: 'assets/poster-paper-x-earth.jpg',
+        video: 'assets/paper-x-earth-demo.mp4',
+        short: 'Understand your paper footprint and explore small switches to paperless habits.',
+        problem: "Everyday paper use adds up, but it's hard to see its effect on the environment.",
+        built: 'Paper × Earth, a website that helps people understand their paper footprint and encourages small switches to paperless habits.',
+        features: ['Footprint calculator', 'Paperless habits', 'Deployed on Vercel'],
+        tech: 'Web',
+        live: 'https://ecolearn-sandy.vercel.app/',
+        code: 'https://github.com/kartikagrawal2200/Environment-CHE-110-project'
+      }
+    ];
 
-// drag with momentum and 3D tilt
-const v=$('#view'),S=[...v.children];let down=false,x=0,sp=0,raf;
-const tilt=()=>S.forEach(s=>{const d=Math.max(-1,Math.min(1,(s.offsetLeft+s.offsetWidth/2-v.scrollLeft-v.clientWidth/2)/s.offsetWidth));s.style.transform=`rotateY(${-d*18}deg) scale(${1-Math.abs(d)*.08})`});
-v.onscroll=tilt;const center=()=>{const s=S[1]||S[0];v.scrollLeft=s.offsetLeft+s.offsetWidth/2-v.clientWidth/2;tilt()};center();addEventListener('load',center);document.fonts.ready.then(center);addEventListener('resize',tilt);
-v.onpointerdown=e=>{if(e.pointerType!='mouse'||e.target.closest('a'))return;cancelAnimationFrame(raf);down=true;x=e.clientX;sp=0;v.classList.add('drag')};
-addEventListener('pointermove',e=>{if(!down)return;sp=x-e.clientX;x=e.clientX;v.scrollLeft+=sp});
-addEventListener('pointerup',()=>{if(!down)return;down=false;const glide=()=>{if(Math.abs(sp)>1){v.scrollLeft+=sp;sp*=.92;raf=requestAnimationFrame(glide)}else v.classList.remove('drag')};glide()});
-v.onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();v.scrollBy({left:k*(S[0].offsetWidth+30),behavior:'smooth'})}};
+    // Hero app window slider
+    let activeIdx = 0;
+    const tabs = [...document.querySelectorAll('.project-tab')];
+    const imgs = [...document.querySelectorAll('#winScreen img')];
+    const winTitle = document.getElementById('winTitle');
+    const winStatus = document.getElementById('winStatus');
+    const capName = document.getElementById('capName');
+    const capDesc = document.getElementById('capDesc');
 
-// Contact form: sends to the email in data.js through Web3Forms (or opens an email draft if no key is set)
-const cf=document.getElementById('contactForm'), fs=document.getElementById('formStatus');
-cf.addEventListener('submit',async e=>{
-  e.preventDefault();
-  if(!D.web3formsKey){
-    const body=`${cf.option.value}\n\n${cf.message.value}\n\nFrom: ${cf.name.value} (${cf.email.value})`;
-    location.href=`mailto:${D.email}?subject=${encodeURIComponent('Portfolio message from '+cf.name.value+' ('+cf.option.value+')')}&body=${encodeURIComponent(body)}`;
-    return;
-  }
-  const fd=new FormData(cf);
-  fd.append('access_key',D.web3formsKey);
-  fd.append('subject','New message from your portfolio');
-  fs.textContent='Sending...';
-  try{
-    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',body:fd});
-    const j=await r.json();
-    fs.textContent=j.success?'Thanks! Your message has been sent.':'Could not send. Please email me directly.';
-    if(j.success)cf.reset();
-  }catch{fs.textContent='Network error. Please email me directly.';}
-});
+    function selectPreview(idx) {
+      activeIdx = idx;
+      const p = projectConfig[idx];
+      tabs.forEach((t, i) => {
+        t.classList.toggle('is-active', i === idx);
+        t.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+      });
+      imgs.forEach((img, i) => img.classList.toggle('is-active', i === idx));
+      winTitle.textContent = p.name;
+      winStatus.textContent = p.status;
+      capName.textContent = p.name;
+      capDesc.textContent = p.short;
+    }
 
-// Nav highlight
-const N=[...document.querySelectorAll('nav a[href^="#"]')];
-const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)N.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
-document.querySelectorAll('section[id]').forEach(s=>o.observe(s));
-</script></body></html>
+    function scrollToActiveProject() {
+      const target = document.getElementById(projectConfig[activeIdx].id);
+      if (target) target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
+    }
+
+    tabs.forEach(tab => tab.addEventListener('click', () => selectPreview(Number(tab.dataset.idx))));
+    document.getElementById('winScreen').addEventListener('click', scrollToActiveProject);
+    document.getElementById('heroLiveBtn').addEventListener('click', scrollToActiveProject);
+    document.getElementById('capBtn').addEventListener('click', scrollToActiveProject);
+
+    // Projects list (01-04 alternating layout)
+    document.getElementById('projectList').innerHTML = projectConfig.map((p, i) => `
+      <article class="project-box${i % 2 === 1 ? ' flip' : ''}" id="${esc(p.id)}">
+        <div class="project-media">
+          <img class="project-poster-fallback" src="${esc(p.poster)}" alt="${esc(p.name)} screenshot">
+          <video data-src="${esc(p.video)}" poster="${esc(p.poster)}" muted loop playsinline controls preload="none" aria-label="${esc(p.name)} demo video"></video>
+        </div>
+        <div class="project-details">
+          <div class="project-meta">
+            <span class="project-num">${esc(p.num)}</span>
+            <span class="project-status">${esc(p.status)}</span>
+          </div>
+          <h3>${esc(p.name)}</h3>
+          <div class="detail-block">
+            <span class="detail-label">Problem</span>
+            <p>${esc(p.problem)}</p>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">What I built</span>
+            <p>${esc(p.built)}</p>
+          </div>
+          <div class="chips">${p.features.map(f => `<span class="chip">${esc(f)}</span>`).join('')}</div>
+          <p class="tech-line"><strong>Tech used:</strong> ${esc(p.tech)}</p>
+          ${(p.live || p.code) ? `
+            <div class="project-actions">
+              ${p.live ? `<a class="btn" href="${esc(p.live)}" target="_blank" rel="noopener">Open app</a>` : ''}
+              ${p.code ? `<a class="btn secondary" href="${esc(p.code)}" target="_blank" rel="noopener">Code</a>` : ''}
+            </div>
+          ` : ''}
+        </div>
+      </article>
+    `).join('');
+
+    // Lazy-load project videos near viewport and play muted only when visible
+    const videos = [...document.querySelectorAll('.project-media video')];
+    const loadVideo = v => {
+      if (v.dataset.loaded) return;
+      v.dataset.loaded = '1';
+      v.src = v.dataset.src;
+      v.addEventListener('loadeddata', () => {
+        v.classList.add('is-ready');
+        v.closest('.project-media')?.classList.add('video-loaded');
+      }, { once: true });
+      v.load();
+    };
+
+    const loadObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          loadVideo(entry.target);
+          loadObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '240px 0px' });
+
+    const playObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        const v = entry.target;
+        if (entry.isIntersecting && !reducedMotion) {
+          if (!v.dataset.loaded) loadVideo(v);
+          const p = v.play();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+
+    videos.forEach(v => {
+      loadObserver.observe(v);
+      playObserver.observe(v);
+    });
+
+    // Skills (grouped by purpose, no percentage bars)
+    document.getElementById('skillsGrid').innerHTML = D.skills.groups.map(g => `
+      <div class="card skill-group">
+        <h3>${esc(g.title)}</h3>
+        <div class="chips" style="margin:0">${g.items.map(item => `<span class="chip">${esc(item)}</span>`).join('')}</div>
+      </div>
+    `).join('');
+
+    // GitHub / LeetCode / LinkedIn
+    document.getElementById('ghLink').href = `https://github.com/${encodeURIComponent(D.github)}`;
+    document.getElementById('ghLink').textContent = `@${D.github} ↗`;
+    document.getElementById('liLink').href = D.linkedin;
+    setTxt('lcSolved', L.solved);
+    setTxt('liFollowers', D.linkedinFollowers);
+
+    document.getElementById('ghTiles').innerHTML = [
+      ['t-repos', 'Repos', GM.repos],
+      ['t-stars', 'Stars', GM.stars],
+      ['t-contrib', 'Contrib.', GM.contributions],
+      ['t-followers', 'Followers', GM.followers]
+    ].map(([id, label, val]) => `<div class="stat-tile"><strong id="${id}">${esc(val)}</strong><span>${label}</span></div>`).join('');
+
+    document.getElementById('ghMeta').innerHTML = `
+      <span>Since <strong>${esc(G.since)}</strong></span>
+      <span>Active days <strong>${esc(G.activeDays)}</strong></span>
+      <span>Longest streak <strong>${esc(G.longest)} days</strong></span>
+      <span>Best day <strong>${esc(G.bestDay)}</strong></span>
+    `;
+
+    document.getElementById('ghChartWrap').innerHTML =
+      `<img src="https://ghchart.rshah.org/08775c/${encodeURIComponent(D.github)}" alt="GitHub contribution chart for ${esc(D.github)}">`;
+
+    const fetchJson = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
+    fetchJson(`https://api.github.com/users/${encodeURIComponent(D.github)}`)
+      .then(u => { setTxt('t-repos', u.public_repos); setTxt('t-followers', u.followers); })
+      .catch(() => {});
+    fetchJson(`https://api.github.com/users/${encodeURIComponent(D.github)}/repos?per_page=100`)
+      .then(rs => { setTxt('t-stars', rs.filter(r => !r.fork).reduce((a, r) => a + r.stargazers_count, 0)); })
+      .catch(() => {});
+
+    // Contact form (existing Web3Forms setup from data.js)
+    const cf = document.getElementById('contactForm');
+    const fs = document.getElementById('formStatus');
+    cf.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!D.web3formsKey) {
+        const body = `${cf.option.value}\n\n${cf.message.value}\n\nFrom: ${cf.name.value} (${cf.email.value})`;
+        location.href = `mailto:${D.email}?subject=${encodeURIComponent('Portfolio message from ' + cf.name.value + ' (' + cf.option.value + ')')}&body=${encodeURIComponent(body)}`;
+        return;
+      }
+      const fd = new FormData(cf);
+      fd.append('access_key', D.web3formsKey);
+      fd.append('subject', 'New message from your portfolio');
+      fs.textContent = 'Sending...';
+      try {
+        const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd });
+        const j = await r.json();
+        fs.textContent = j.success ? 'Thanks! Your message has been sent.' : 'Could not send. Please try again.';
+        if (j.success) cf.reset();
+      } catch {
+        fs.textContent = 'Network error. Please try again.';
+      }
+    });
+
+    // Active nav highlight
+    const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+    const secObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-40% 0px -50%' });
+    document.querySelectorAll('section[id]').forEach(sec => secObserver.observe(sec));
+  </script>
+</body>
+</html>
