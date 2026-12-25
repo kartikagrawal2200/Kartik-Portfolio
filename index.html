@@ -73,14 +73,34 @@ $('#gh').innerHTML=`<div class="ptitle"><span>GitHub activity</span><a class="mi
 <h4>Recently worked on</h4><div class="repo3">${G.recent.map(r=>`<a class="repo" href="https://github.com/${esc(D.github)}" target="_blank" rel="noopener">${esc(r)}</a>`).join('')}</div>`;
 
 // Projects
-$('#view').innerHTML=D.projects.map(p=>`<article class="slide card"><div class="shot">${esc(p.name)}<img src="${p.photo}" alt="${esc(p.name)} screenshot" draggable="false" onerror="this.remove()"></div><span class="status">${esc(p.status)}</span><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p><h4>What I built</h4><p>${esc(p.built)}</p><div class="feat">${p.features.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p><b>Built with:</b> ${esc(p.tech)}</p>${link(p.live,'Live demo')}${p.code?link(p.code,'Source code'):'<p class="note">Source code is private.</p>'}</article>`).join('');
+const MEDIA_MAP={
+  Samajh:{cover:'assets/projects/samajh.jpg',video:'assets/samajh-demo.mp4'},
+  Hubverse:{cover:'assets/projects/hubverse.jpg',video:'assets/hubverse-demo.mp4'},
+  SpendLeaf:{cover:'assets/projects/spendleaf.png',video:'assets/spendleaf-demo.mp4'},
+  EcoLearn:{cover:'assets/projects/paper-earth.jpg',video:'assets/paper-earth-demo.mp4'}
+};
+$('#view').innerHTML=D.projects.map(p=>{const m=MEDIA_MAP[p.name]||{cover:p.photo,video:''};return `<article class="slide card"><div class="shot">${esc(p.name)}<img src="${esc(m.cover)}" alt="${esc(p.name)} screenshot" draggable="false" onerror="this.remove()">${m.video?`<button class="shot-play" type="button" aria-label="Play ${esc(p.name)} demo video"></button><video data-src="${esc(m.video)}" controls preload="none" playsinline aria-label="${esc(p.name)} demo video"></video><button class="shot-close" type="button" aria-label="Close ${esc(p.name)} demo video">&times;</button>`:''}</div><span class="status">${esc(p.status)}</span><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p><h4>What I built</h4><p>${esc(p.built)}</p><div class="feat">${p.features.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p><b>Built with:</b> ${esc(p.tech)}</p>${link(p.live,'Live demo')}${p.code?link(p.code,'Source code'):'<p class="note">Source code is private.</p>'}</article>`}).join('');
+const stopShot=s=>{const vid=s.querySelector('video');if(vid){vid.pause();vid.currentTime=0}s.classList.remove('playing')};
+document.querySelectorAll('.shot').forEach(s=>{
+  const play=s.querySelector('.shot-play'),close=s.querySelector('.shot-close'),vid=s.querySelector('video');
+  if(!play||!vid)return;
+  play.addEventListener('click',e=>{
+    e.stopPropagation();
+    document.querySelectorAll('.shot.playing').forEach(other=>{if(other!==s)stopShot(other)});
+    if(!vid.getAttribute('src'))vid.src=vid.dataset.src;
+    s.classList.add('playing');
+    vid.play().catch(()=>{});
+  });
+  if(close)close.addEventListener('click',e=>{e.stopPropagation();stopShot(s)});
+  vid.addEventListener('ended',()=>stopShot(s));
+});
 
 
 // drag with momentum and 3D tilt
 const v=$('#view'),S=[...v.children];let down=false,x=0,sp=0,raf;
 const tilt=()=>S.forEach(s=>{const d=Math.max(-1,Math.min(1,(s.offsetLeft+s.offsetWidth/2-v.scrollLeft-v.clientWidth/2)/s.offsetWidth));s.style.transform=`rotateY(${-d*18}deg) scale(${1-Math.abs(d)*.08})`});
 v.onscroll=tilt;const center=()=>{const s=S[1]||S[0];v.scrollLeft=s.offsetLeft+s.offsetWidth/2-v.clientWidth/2;tilt()};center();addEventListener('load',center);document.fonts.ready.then(center);addEventListener('resize',tilt);
-v.onpointerdown=e=>{if(e.pointerType!='mouse'||e.target.closest('a'))return;cancelAnimationFrame(raf);down=true;x=e.clientX;sp=0;v.classList.add('drag')};
+v.onpointerdown=e=>{if(e.pointerType!='mouse'||e.target.closest('a,button,video'))return;cancelAnimationFrame(raf);down=true;x=e.clientX;sp=0;v.classList.add('drag')};
 addEventListener('pointermove',e=>{if(!down)return;sp=x-e.clientX;x=e.clientX;v.scrollLeft+=sp});
 addEventListener('pointerup',()=>{if(!down)return;down=false;const glide=()=>{if(Math.abs(sp)>1){v.scrollLeft+=sp;sp*=.92;raf=requestAnimationFrame(glide)}else v.classList.remove('drag')};glide()});
 v.onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.preventDefault();v.scrollBy({left:k*(S[0].offsetWidth+30),behavior:'smooth'})}};
