@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experience | Kartik Agrawal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><nav><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#github">GitHub</a><a href="index.html#projects">Projects</a><a href="experience.html" class="on">Experience</a><a href="index.html#contact">Contact</a></nav>
+<section><h1 class="page">My journey</h1><div class="line" id="exp"></div></section>
+<script src="data.js"></script>
+<script>
+document.querySelector('#exp').innerHTML=DATA.experience.map(e=>`<div class="card step rv"><p><b>${e.when}</b></p><h3>${e.title}</h3><p>${e.text}</p><div class="tags">${e.tags.map(t=>`<i>${t}</i>`).join('')}</div></div>`).join('');
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -40px'});
+document.querySelectorAll('.rv').forEach(el=>o.observe(el));
+</script></body></html>
