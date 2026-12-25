@@ -53,7 +53,7 @@ const DATA = {
       features: ["Sign-up before download", "Publisher workspace", "Admin approval", "Supabase auth and data", "Deployed on Vercel"]
     },
     {
-      name: "SpendLeaf", photo: "assets/projects/spendleaf.jpg", status: "Built", tech: "Android, Render", live: "", code: "",
+      name: "SpendLeaf", photo: "assets/projects/spendleaf.jpg", status: "Built", tech: "Android, Render", live: "", code: "https://github.com/kartikagrawal2200/spendleaf",
       text: "An expense tracking app for Android with bill photos and an AI chatbot.",
       built: "An Android app to log expenses, attach bill photos and ask an AI chatbot about my spending.",
       features: ["Expense tracking", "Bill photo capture", "AI chatbot", "Render backend"]
