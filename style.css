@@ -127,7 +127,7 @@ a.row:hover{background:#ffffff80;padding-left:20px}a.row::after{content:"›";fo
 .lead{font-size:18px;margin-bottom:10px}
 .btn.alt{background:var(--bg);color:var(--ink)}
 .float{position:absolute;z-index:2;padding:6px 16px;border-radius:99px;background:var(--bg);box-shadow:var(--up);font-weight:600;font-size:14px;border:1px solid var(--pk);animation:bob 4s ease-in-out infinite}
-.f1{top:12%;right:4%}.f2{bottom:14%;left:46%;animation-delay:1.3s}.f3{top:60%;right:-2%;animation-delay:2.4s}
+.f1{top:12%;right:4%}.f2{bottom:14%;left:46%;animation-delay:1.3s}.f3{top:60%;right:0;animation-delay:2.4s}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @media(max-width:760px){.float{display:none}}
 .float-card{animation:bob 5s ease-in-out infinite;border-top:3px solid var(--pk)}
@@ -155,8 +155,10 @@ a.row:hover{background:#ffffff80;padding-left:20px}a.row::after{content:"›";fo
 .bigstat span{font-size:16px;opacity:.8}
 
 /* ---- v16 final: round nav + interactive skills ---- */
-nav a{border-radius:999px;padding:8px 18px;min-width:44px;text-align:center}
-nav{border-radius:999px;padding:8px 10px}
+nav{border-radius:999px;padding:8px 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex-shrink:0;border-radius:999px;padding:8px 18px;min-width:44px;text-align:center}
+@media(max-width:760px){nav a{padding:6px 12px}}
 .cbox{cursor:pointer;transition:transform .3s,outline-color .3s}
 .cbox:hover{transform:translateY(-4px);outline:2px solid var(--pk)}
 .cbox.open{outline:2px solid var(--pk)}
