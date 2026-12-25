@@ -12,7 +12,7 @@ const DATA = {
   },
   // GitHub numbers shown until the live GitHub API loads (update by hand)
   github: "kartikagrawal2200",
-  githubManual: { repos: 23, stars: 25, followers: 3, contributions: 451 },
+  githubManual: { repos: 24, stars: 44, followers: 3, contributions: 451 },
   linkedinFollowers: "407",
   // LeetCode numbers (update by hand as you solve more)
   leetcode: { solved: 57 },
