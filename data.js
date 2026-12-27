@@ -39,13 +39,6 @@ const DATA = {
     { label: "Follow on Instagram", value: "@kapex_tech", link: "https://www.instagram.com/kapex_tech" }],
   projects: [
     {
-      name: "Samajh", photo: "assets/projects/samajh.jpg", status: "Live", tech: "FastAPI, Gemini",
-      live: "https://samajh-frontend-nqre.vercel.app/", code: "",
-      text: "Upload a photo or PDF of a confusing document and get it explained in Hinglish, Hindi or other languages.",
-      built: "A tool that reads a photo or PDF of a document and explains it in simple everyday language.",
-      features: ["Photo and PDF upload", "Hinglish and Hindi output", "FastAPI backend", "Gemini for explanations"]
-    },
-    {
       name: "Hubverse", photo: "assets/projects/hubverse.jpg", status: "Live, in progress", tech: "Next.js, Supabase, Vercel, Render",
       live: "https://hubverse-market.vercel.app/", code: "",
       text: "My own web app store for Android apps and web apps, with sign-up before download, a publisher workspace and admin approval.",
@@ -53,10 +46,19 @@ const DATA = {
       features: ["Sign-up before download", "Publisher workspace", "Admin approval", "Supabase auth and data", "Deployed on Vercel"]
     },
     {
-      name: "SpendLeaf", photo: "assets/projects/spendleaf.jpg", status: "Built", tech: "Android, Render", live: "", code: "https://github.com/kartikagrawal2200/spendleaf",
-      text: "An expense tracking app for Android with bill photos and an AI chatbot.",
-      built: "An Android app to log expenses, attach bill photos and ask an AI chatbot about my spending.",
-      features: ["Expense tracking", "Bill photo capture", "AI chatbot", "Render backend"]
+      name: "Samajh", photo: "assets/projects/samajh.jpg", status: "Live", tech: "FastAPI, Gemini",
+      live: "https://samajh-frontend-nqre.vercel.app/", code: "",
+      text: "Upload a photo or PDF of a confusing document and get it explained in Hinglish, Hindi or other languages.",
+      built: "A tool that reads a photo or PDF of a document and explains it in simple everyday language.",
+      features: ["Photo and PDF upload", "Hinglish and Hindi output", "FastAPI backend", "Gemini for explanations"]
+    },
+    {
+      name: "Museum Explorer", photo: "assets/museum-explorer.jpg", status: "Live", tech: "",
+      live: "https://museum-explorers.vercel.app/",
+      code: "https://github.com/kartikagrawal2200/museum-explorer",
+      text: "Explore open-access world heritage sculptures, vessels, coins, weapons, and textiles shaped by cultures around the world.",
+      built: "A web platform for exploring museum objects by category and country through a gallery walk.",
+      features: []
     },
     {
       name: "EcoLearn", photo: "assets/projects/ecolearn.jpg", status: "Live", tech: "Web",
@@ -65,6 +67,12 @@ const DATA = {
       text: "An education website about the environment.",
       built: "An environment education website made for my CHE-110 coursework.",
       features: ["Environment lessons", "Interactive web pages", "Deployed on Vercel"]
+    },
+    {
+      name: "SpendLeaf", photo: "assets/projects/spendleaf.jpg", status: "Built", tech: "Android, Render", live: "", code: "https://github.com/kartikagrawal2200/spendleaf",
+      text: "An expense tracking app for Android with bill photos and an AI chatbot.",
+      built: "An Android app to log expenses, attach bill photos and ask an AI chatbot about my spending.",
+      features: ["Expense tracking", "Bill photo capture", "AI chatbot", "Render backend"]
     }],
   experience: [
     { when: "July 2026", title: "Started college", text: "Joined B.Tech CSE (AI/ML) at Lovely Professional University and began exploring how programming works.", tags: ["LPU", "AI/ML"] },
