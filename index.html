@@ -61,11 +61,7 @@ setTxt('t-li2',D.linkedinFollowers);
 
 // GitHub tiles & panel (live data via /api/github serverless function)
 const tile=(id,label,val)=>`<div class="card num tile float-card"><b id="${id}">${esc(val)}</b><span>${label}</span></div>`;
-const GH_RECENT=[
-  {name:'Museum Explorer',url:'https://github.com/kartikagrawal2200/museum-explorer'},
-  {name:'SpendLeaf',url:'https://github.com/kartikagrawal2200/spendleaf'},
-  {name:'Hubverse',url:'https://github.com/kartikagrawal2200'}
-];
+const GH_RECENT=['Museum Explorer','Hubverse','Samajh'];
 const renderGhLoading=()=>{
   $('#tiles').innerHTML=tile('t-repos','Repositories','…')+tile('t-stars','Stars','…')+tile('t-contrib','Contributions','…')+tile('t-followers','Followers','…');
   $('#gh').innerHTML=`<div class="ptitle"><span>GitHub activity</span><a class="mini" href="https://github.com/${esc(D.github)}" target="_blank" rel="noopener">@${esc(D.github)} ↗</a></div>
@@ -84,7 +80,7 @@ const renderGhData=d=>{
 <div class="streak"><div><b>${esc(d.contributions)}</b><span>Contributions since ${esc(d.since)}</span></div><div><b>${esc(d.currentStreak)}</b><span>Current streak</span></div><div><b>${esc(d.longestStreak)}</b><span>Longest streak<br>${esc(d.longestRange)}</span></div></div>
 <div class="kv"><span>Active days <b>${esc(d.activeDays)}</b></span><span>Avg per day <b>${esc(d.avgPerDay)}</b></span><span>Best day <b>${esc(d.bestDay)}</b></span></div>
 <div class="graph"><img src="https://ghchart.rshah.org/0f8f83/${esc(D.github)}" alt="GitHub contribution graph"></div>
-<h4>Recently worked on</h4><div class="repo3">${recent.map(r=>`<a class="repo" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.name)}</a>`).join('')}</div>`;
+<h4>Recently worked on</h4><div class="repo3">${recent.map(r=>`<a class="repo" href="https://github.com/${esc(D.github)}" target="_blank" rel="noopener noreferrer">${esc(r)}</a>`).join('')}</div>`;
 };
 async function loadGitHub(){
   renderGhLoading();

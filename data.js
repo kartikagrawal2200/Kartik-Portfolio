@@ -8,7 +8,7 @@ const DATA = {
   githubStats: {
     total: 451, since: "Jul 10, 2026", current: 0, longest: 6, longestRange: "Dec 18 to Dec 23, 2026",
     activeDays: 44, avgPerDay: 1.26, bestDay: "65 on Sep 12, 2026",
-    recent: ["Museum Explorer", "SpendLeaf", "Hubverse"]
+    recent: ["Museum Explorer", "Hubverse", "Samajh"]
   },
   // GitHub numbers shown until the live GitHub API loads (update by hand)
   github: "kartikagrawal2200",
